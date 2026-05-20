@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosso Teste de Sintonia ❤️</title>
+  <!-- Google Fonts Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Heart Rain Container -->
+  <div id="heart-container" class="heart-container"></div>
+
+  <!-- Mobile View Container -->
+  <main class="app-container">
+    
+    <!-- WELCOME SCREEN -->
+    <section id="welcome-screen" class="card active">
+      <div class="header-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="icon-pulse">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+      
+      <h1>Nosso Teste de Sintonia</h1>
+      <p class="description">Será que fomos mesmo feitos um para o outro? Digite seu nome abaixo para iniciar o teste de compatibilidade definitivo com o <strong>Isidoro</strong>!</p>
+      
+      <div class="input-group">
+        <label for="name-two">Seu Nome</label>
+        <input type="text" id="name-two" placeholder="Ex: Giovanna" maxlength="25">
+      </div>
+      
+      <button id="start-btn" class="primary-btn">
+        <span>Começar Desafio</span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="btn-icon">
+          <path d="M8 5v14l11-7z"/>
+        </svg>
+      </button>
+    </section>
+
+    <!-- QUIZ SCREEN -->
+    <section id="quiz-screen" class="card">
+      <div class="quiz-header">
+        <span id="question-indicator" class="badge">Pergunta 1 de 5</span>
+        <div class="progress-bar-container">
+          <div id="progress-bar" class="progress-bar" style="width: 20%;"></div>
+        </div>
+      </div>
+
+      <h2 id="question-text">Pergunta do quiz?</h2>
+
+      <div id="options-container" class="options-container">
+        <!-- Buttons injected by JS -->
+      </div>
+
+      <!-- POPUP OVERLAY (FEEDBACK) -->
+      <div id="feedback-overlay" class="feedback-overlay">
+        <div class="feedback-content">
+          <span class="feedback-emoji">🤭</span>
+          <p id="feedback-message">Comentário engraçado!</p>
+          <button id="next-btn" class="primary-btn">
+            <span>Avançar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="btn-icon">
+              <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOADER SCREEN -->
+    <section id="loader-screen" class="card">
+      <div class="loader-content">
+        <div class="heart-spinner">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="icon-pulse">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+        </div>
+        <h2 id="loader-title">Processando Compatibilidade...</h2>
+        <p id="loader-text" class="description">Verificando nível de drama...</p>
+      </div>
+    </section>
+
+    <!-- RESULT SCREEN -->
+    <section id="result-screen" class="card">
+      <div class="result-header">
+        <div class="compat-circle">
+          <svg class="circle-svg" viewBox="0 0 36 36">
+            <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+            <path id="circle-progress" class="circle-fill" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+          </svg>
+          <div class="percentage-container">
+            <span id="percentage-val">0%</span>
+            <span class="percentage-lbl">Sintonia</span>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="result-title">Destinados a Ficar Juntos!</h2>
+      
+      <!-- Couple Photo Container -->
+      <div class="photo-frame">
+        <img id="couple-photo" src="foto_casal.jpeg" alt="Nossa Foto" onerror="this.src='couple_love_final.png';">
+        <div class="photo-overlay">
+          <span>Nós Dois ❤️</span>
+        </div>
+      </div>
+
+      <div class="love-letter">
+        <p id="love-message-text">
+          Não importa quem come o último pedaço de pizza ou quem demora 2 horas para se arrumar. No final das contas, cada detalhe em nós se encaixa perfeitamente. Fomos feitos um para o outro! Amo você! ❤️
+        </p>
+      </div>
+
+      <div class="whatsapp-btn-wrapper">
+        <div class="floating-pointer-badge">
+          <span>Clique aqui para falar com ele!</span>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M20 12l-1.41-1.41L13 16.17V4h-2v12.17l-5.58-5.59L4 12l8 8 8-8z"/>
+          </svg>
+        </div>
+        
+        <a id="love-shower-btn" href="#" target="_blank" class="love-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="love-btn-icon">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+          <span>Chuva de Corações!</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
